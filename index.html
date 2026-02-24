@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wenifredo Alo - Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #0f172a; /* Dark navy background */
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        /* HEADER LEFT LAYOUT */
+        header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 15px;
+            object-fit: cover;
+            border: 4px solid #2563eb;
+        }
+
+        .header-text h1 {
+            font-size: 2.2em;
+            color: #0f172a;
+        }
+
+        .subtitle {
+            color: #2563eb;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            color: #2563eb;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #2563eb;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            transition: 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: #1e40af;
+            transform: translateY(-3px);
+        }
+
+        .project-card {
+            padding: 20px;
+            border-radius: 10px;
+            background: #f1f5f9;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        footer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.9em;
+            margin-top: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-img {
+                border-radius: 50%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <img src="profile.jpg" alt="Wenifredo Alo" class="profile-img">
+            <div class="header-text">
+                <h1>Wenifredo B. Alo</h1>
+                <p class="subtitle">Bachelor of Science in Information Technology - 3rd Year</p>
+            </div>
+        </header>
+
+        <section>
+            <h2>Career Objective</h2>
+            <p>
+                To leverage my skills and experience to become a proficient IT professional, driving innovation and excellence in the tech industry.
+            </p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">HTML</div>
+                <div class="skill-tag">CSS</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">Problem Solving</div>
+                <div class="skill-tag">UI Design</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact Information</h2>
+            <div class="contact-info">
+                <div>Email: wenifredo1308@gmail.com</div>
+                <div>Phone: 09519652318</div>
+                <div>FB: Wenifredo Alo</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Wenifredo Alo | Portfolio</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
